@@ -1,37 +1,63 @@
 # 🍽️ Cardápio
 
-::: warning Página em construção
-A estrutura padrão está pronta abaixo; o conteúdo detalhado desta seção será preenchido em breve.
-:::
-
-Seção para planejar as refeições da semana.
+Planeje o que comer em cada refeição do dia — café, almoço, lanche, jantar. Decida com
+antecedência, evite a dúvida do "o que fazer hoje?" e ainda registre calorias se quiser.
 
 ::: tip 📷 Captura sugerida
-Tela principal de **Cardápio** → salvar em `docs/public/img/cardapio.png` e inserir com
-`![Cardápio](/img/cardapio.png)`.
+Cardápio de um dia com as refeições preenchidas →
+`docs/public/img/cardapio-dia.png`.
 :::
 
 ## O que é
 
-_Breve descrição do que é a seção **Cardápio** e onde encontrá-la no app._
+Um planejador de refeições por dia. Cada dia tem suas **refeições** (as fatias do dia, que
+você pode personalizar), e em cada uma você anota **o que vai comer**, mais notas e calorias
+opcionais.
 
 ## Para que serve
 
-- _Benefício 1_
-- _Benefício 2_
+- Planejar as refeições com antecedência e comer melhor.
+- Evitar desperdício, já sabendo o que comprar (liga-se ao Mercado) e cozinhar.
+- Acompanhar **calorias** por refeição, se fizer sentido para você.
 
 ## Como usar (passo a passo)
 
-1. _Passo 1_
-2. _Passo 2_
-3. _Passo 3_
+1. Abra o **Cardápio** e escolha o dia.
+2. Toque numa **refeição** (ex.: Almoço) e escreva **o que vai comer**.
+3. Se quiser, adicione **anotações** (receita, ingredientes) e **calorias**.
+4. Repita para as outras refeições do dia.
+5. **Personalize as refeições** do seu dia em *Gerenciar*: renomeie, reordene, adicione ou
+   remova (ex.: incluir "Ceia" ou "Pré-treino").
+6. Salve um dia inteiro como **favorito** e **aplique** depois num outro dia para repetir o
+   cardápio.
+
+::: tip 📷 Captura sugerida
+Editor de uma refeição, mostrando o campo de calorias →
+`docs/public/img/cardapio-refeicao.png`.
+:::
+
+## Refeições personalizáveis e favoritos
+
+- **Personalizar refeições:** o conjunto (café, almoço, lanche, jantar…) é seu — ajuste em
+  *Gerenciar* para refletir sua rotina.
+- **Favoritos:** guarde cardápios que você repete (ex.: "Dia de treino") e reaplique quando
+  quiser, sem redigitar.
 
 ## Exemplos de preenchimento
 
-- _Exemplo prático 1_
-- _Exemplo prático 2_
+- **Dia comum** → Café: pão + fruta; Almoço: arroz, feijão, frango; Lanche: iogurte;
+  Jantar: sopa.
+- **Semana planejada** → preencha os 7 dias no domingo e monte a compra no
+  **[Mercado](/secoes/mercado)**.
+- **Controle de calorias** → informe as calorias por refeição para acompanhar o total do dia.
 
 ## Dicas para explorar o máximo
 
-- _Dica 1_
-- _Dica 2_
+- **Planeje a semana de uma vez:** decidir tudo junto poupa decisões diárias e reduz idas ao
+  mercado.
+- **Use favoritos para dias-tipo:** "dia leve", "dia de treino", "fim de semana".
+- **Anote a receita na nota:** assim o cardápio já vira lista de ingredientes.
+
+::: info Relacionado
+Depois de planejar, monte a lista de compras no **[Mercado](/secoes/mercado)**.
+:::

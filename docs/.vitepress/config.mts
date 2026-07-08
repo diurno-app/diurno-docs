@@ -10,31 +10,31 @@ import { defineConfig } from 'vitepress'
 const BASE = '/lilys-planners-docs/'
 
 // Ordem das seções na barra lateral (mesma para todos os idiomas).
-// [slug do arquivo, rótulo PT, rótulo EN]. Ao adicionar um idioma novo,
-// acrescente mais um rótulo e um bloco de locale abaixo.
-const SECTIONS: [string, string, string][] = [
-  ['agenda',       'Agenda',           'Calendar'],
-  ['aniversarios', 'Aniversários',     'Birthdays'],
-  ['historico',    'Histórico',        'History'],
-  ['financas',     'Finanças',         'Finances'],
-  ['notas',        'Notas',            'Notes'],
-  ['habitos',      'Hábitos',          'Habits'],
-  ['humor',        'Humor',            'Mood'],
-  ['ciclo',        'Ciclo',            'Cycle'],
-  ['metas',        'Metas',            'Goals'],
-  ['listas',       'Listas',           'Lists'],
-  ['mercado',      'Mercado',          'Groceries'],
-  ['cardapio',     'Cardápio',         'Meal Plan'],
-  ['desejos',      'Lista de Desejos', 'Wishlist'],
-  ['gratidao',     'Gratidão',         'Gratitude'],
-  ['cultura',      'Cultura',          'Culture'],
-  ['rotina',       'Minha Rotina',     'My Routine'],
-  ['links',        'Meus Links',       'My Links'],
+// [slug do arquivo, rótulo PT, rótulo EN, rótulo ES]. Ao adicionar um idioma
+// novo, acrescente mais um rótulo e um bloco de locale abaixo.
+const SECTIONS: [string, string, string, string][] = [
+  ['agenda',       'Agenda',           'Calendar',  'Agenda'],
+  ['aniversarios', 'Aniversários',     'Birthdays', 'Cumpleaños'],
+  ['historico',    'Histórico',        'History',   'Historial'],
+  ['financas',     'Finanças',         'Finances',  'Finanzas'],
+  ['notas',        'Notas',            'Notes',     'Notas'],
+  ['habitos',      'Hábitos',          'Habits',    'Hábitos'],
+  ['humor',        'Humor',            'Mood',      'Estado de ánimo'],
+  ['ciclo',        'Ciclo',            'Cycle',     'Ciclo'],
+  ['metas',        'Metas',            'Goals',     'Metas'],
+  ['listas',       'Listas',           'Lists',     'Listas'],
+  ['mercado',      'Mercado',          'Groceries', 'Compras'],
+  ['cardapio',     'Cardápio',         'Meal Plan', 'Menú'],
+  ['desejos',      'Lista de Desejos', 'Wishlist',  'Lista de deseos'],
+  ['gratidao',     'Gratidão',         'Gratitude', 'Gratitud'],
+  ['cultura',      'Cultura',          'Culture',   'Cultura'],
+  ['rotina',       'Minha Rotina',     'My Routine','Mi rutina'],
+  ['links',        'Meus Links',       'My Links',  'Mis enlaces'],
 ]
 
-// Monta os itens da sidebar para um idioma. `prefix` é '' para PT (raiz) ou
-// '/en' para inglês; `idx` escolhe a coluna do rótulo (1 = PT, 2 = EN).
-function sidebarItems(prefix: string, idx: 1 | 2) {
+// Monta os itens da sidebar para um idioma. `prefix` é '' para PT (raiz),
+// '/en' ou '/es'; `idx` escolhe a coluna do rótulo (1=PT, 2=EN, 3=ES).
+function sidebarItems(prefix: string, idx: 1 | 2 | 3) {
   return SECTIONS.map(s => ({ text: s[idx], link: `${prefix}/secoes/${s[0]}` }))
 }
 
@@ -112,6 +112,31 @@ export default defineConfig({
         sidebarMenuLabel: 'Menu',
         lastUpdatedText: 'Last updated',
         langMenuLabel: 'Change language',
+      },
+    },
+
+    // ── Español ─────────────────────────────────────────────────────────────
+    es: {
+      label: 'Español',
+      lang: 'es-ES',
+      link: '/es/',
+      title: "Lily's Planners",
+      description: 'Guía completa de la app — secciones, funciones, filtros y consejos de uso.',
+      themeConfig: {
+        nav: [
+          { text: 'Inicio', link: '/es/' },
+          { text: 'Secciones', link: '/es/secoes/agenda' },
+        ],
+        sidebar: {
+          '/es/secoes/': [{ text: 'Secciones del Planner', items: sidebarItems('/es', 3) }],
+        },
+        outline: { label: 'En esta página', level: [2, 3] },
+        docFooter: { prev: 'Anterior', next: 'Siguiente' },
+        darkModeSwitchLabel: 'Apariencia',
+        returnToTopLabel: 'Volver arriba',
+        sidebarMenuLabel: 'Menú',
+        lastUpdatedText: 'Actualizado el',
+        langMenuLabel: 'Cambiar idioma',
       },
     },
   },

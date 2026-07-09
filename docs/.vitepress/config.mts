@@ -30,6 +30,7 @@ const SECTIONS: [string, string, string, string][] = [
   ['cultura',      'Cultura',          'Culture',   'Cultura'],
   ['rotina',       'Minha Rotina',     'My Routine','Mi rutina'],
   ['links',        'Meus Links',       'My Links',  'Mis enlaces'],
+  ['encomendas',   'Encomendas',       'Parcels',   'Encomiendas'],
 ]
 
 // Monta os itens da sidebar para um idioma. `prefix` é '' para PT (raiz),

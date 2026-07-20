@@ -6,8 +6,13 @@ import { defineConfig } from 'vitepress'
 // Site de usuário  → repo chamado <conta>.github.io → base '/'
 // Domínio próprio  → base '/'
 // Ajuste a linha abaixo ao nome final do repositório.
+//
+// ATENÇÃO: este valor precisa ser IDÊNTICO ao nome do repositório no GitHub. Se
+// não bater, o site até publica, mas CSS, JS e links quebram (404) — os caminhos
+// são montados a partir daqui. Está em '/diurno-docs/'; se o repositório novo
+// receber outro nome, troque esta linha junto.
 // ─────────────────────────────────────────────────────────────────────────────
-const BASE = '/lilys-planners-docs/'
+const BASE = '/diurno-docs/'
 
 // Ordem das seções na barra lateral (mesma para todos os idiomas).
 // [slug do arquivo, rótulo PT, rótulo EN, rótulo ES]. Ao adicionar um idioma
@@ -69,7 +74,7 @@ export default defineConfig({
     root: {
       label: 'Português',
       lang: 'pt-BR',
-      title: "Lily's Planners",
+      title: "Diurno",
       description: 'Guia completo do app — seções, recursos, filtros e dicas de uso.',
       themeConfig: {
         nav: [
@@ -96,7 +101,7 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US',
       link: '/en/',
-      title: "Lily's Planners",
+      title: "Diurno",
       description: 'Complete app guide — sections, features, filters and usage tips.',
       themeConfig: {
         nav: [
@@ -121,7 +126,7 @@ export default defineConfig({
       label: 'Español',
       lang: 'es-ES',
       link: '/es/',
-      title: "Lily's Planners",
+      title: "Diurno",
       description: 'Guía completa de la app — secciones, funciones, filtros y consejos de uso.',
       themeConfig: {
         nav: [

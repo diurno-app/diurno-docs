@@ -1,4 +1,4 @@
-# Lily's Planners — Documentação
+# Diurno — Documentação
 
 Site estático (VitePress) com as páginas explicativas de cada seção do app.
 Publicado via **GitHub Pages**.
@@ -30,22 +30,22 @@ docs/
 
 ## Publicar no GitHub Pages (passo a passo)
 
-1. Crie um repositório vazio no GitHub (ex.: `lilys-planners-docs`).
+1. Crie um repositório vazio no GitHub (ex.: `diurno-docs`).
 2. Conecte e envie este projeto:
    ```bash
-   git remote add origin https://github.com/<SUA_CONTA>/lilys-planners-docs.git
+   git remote add origin https://github.com/<SUA_CONTA>/diurno-docs.git
    git branch -M main
    git push -u origin main
    ```
 3. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. Aguarde o workflow "Deploy docs to GitHub Pages" concluir. O site ficará em
-   `https://<SUA_CONTA>.github.io/lilys-planners-docs/`.
+   `https://<SUA_CONTA>.github.io/diurno-docs/`.
 
 ### ⚠️ Ajuste do `base`
 
 O `base` em `docs/.vitepress/config.mts` **precisa bater com o nome do repositório**:
 
-- Repositório `lilys-planners-docs` → `base: '/lilys-planners-docs/'` (padrão atual).
+- Repositório `diurno-docs` → `base: '/diurno-docs/'` (padrão atual).
 - Repositório `<conta>.github.io` (site de usuário) → `base: '/'`.
 - Domínio próprio → `base: '/'` e adicione um arquivo `docs/public/CNAME` com o domínio.
 

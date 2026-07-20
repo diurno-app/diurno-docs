@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: "Lily's Planners"
+  name: "Diurno"
   text: "Guia completo do app"
   tagline: Explore cada seção, recurso e filtro — com exemplos e dicas para aproveitar o máximo do seu planner.
   actions:
@@ -36,7 +36,7 @@ features:
 
 ## Bem-vindo(a) à documentação
 
-Este site reúne explicações detalhadas de **cada seção do Lily's Planners**, com passo a passo,
+Este site reúne explicações detalhadas de **cada seção do Diurno**, com passo a passo,
 imagens, exemplos de preenchimento e sugestões para quem quer explorar o app ao máximo.
 
 Use o menu lateral (em **Seções**) para navegar, ou a busca no topo da página.

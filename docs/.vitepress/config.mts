@@ -10,7 +10,7 @@ import { defineConfig } from 'vitepress'
 // não derruba o site — ele publica, mas CSS, JS e links quebram com 404, porque
 // todos os caminhos são montados a partir daqui.
 //
-// Hoje servimos no domínio próprio diurno.app (ver docs/public/CNAME), que
+// Hoje servimos no subdomínio docs.diurno.app (ver docs/public/CNAME), que
 // entrega na RAIZ — por isso '/'.
 // ─────────────────────────────────────────────────────────────────────────────
 const BASE = '/'

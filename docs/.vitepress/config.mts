@@ -5,14 +5,15 @@ import { defineConfig } from 'vitepress'
 // Site de projeto  → servido em  https://<conta>.github.io/<repo>/  → base '/<repo>/'
 // Site de usuário  → repo chamado <conta>.github.io → base '/'
 // Domínio próprio  → base '/'
-// Ajuste a linha abaixo ao nome final do repositório.
+// ATENÇÃO ao mudar: se um dia o site voltar a ser servido pela URL do GitHub
+// (github.io/<repo>/), este valor precisa virar '/<repo>/' de novo. Errar aqui
+// não derruba o site — ele publica, mas CSS, JS e links quebram com 404, porque
+// todos os caminhos são montados a partir daqui.
 //
-// ATENÇÃO: este valor precisa ser IDÊNTICO ao nome do repositório no GitHub. Se
-// não bater, o site até publica, mas CSS, JS e links quebram (404) — os caminhos
-// são montados a partir daqui. Está em '/diurno-docs/'; se o repositório novo
-// receber outro nome, troque esta linha junto.
+// Hoje servimos no domínio próprio diurno.app (ver docs/public/CNAME), que
+// entrega na RAIZ — por isso '/'.
 // ─────────────────────────────────────────────────────────────────────────────
-const BASE = '/diurno-docs/'
+const BASE = '/'
 
 // Ordem das seções na barra lateral (mesma para todos os idiomas).
 // [slug do arquivo, rótulo PT, rótulo EN, rótulo ES]. Ao adicionar um idioma
